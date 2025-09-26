@@ -1,0 +1,33 @@
+.tenants-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tenants-list {
+  list-style: none;
+  padding: 0;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.list-header {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr;
+  padding: 15px 20px;
+  font-weight: bold;
+  background-color: #ecf0f1;
+  border-bottom: 1px solid #ccc;
+}
+
+.tenant-item {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.tenant-item:last-child {
+  border-bottom: none;
+}
